@@ -19,3 +19,4 @@ Regulator:
 
 Other hacks:
 * https://www.hackster.io/bastiaan-slee/nabaztag-gets-a-new-life-with-google-aiy-e9f2c8
+* http://www.instructables.com/id/Hack-the-Nabaztag/

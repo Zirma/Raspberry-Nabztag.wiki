@@ -16,3 +16,6 @@ Regulator:
 ## Some links about original Nabaztag:
 * Audio converter for ADPCM files (Oki proprietary file format): http://spritesmods.com/?art=nabaztag
 * list of tools & data: http://nabaztools.sourceforge.net/nabaztools-fr.html
+
+Other hacks:
+* https://www.hackster.io/bastiaan-slee/nabaztag-gets-a-new-life-with-google-aiy-e9f2c8

@@ -8,6 +8,12 @@
 * Raspberry Camera
 
 # Raspberry Pin Connections
+Power Supply
+*  1  N/A  : +3,3 V
+*  2  N/A  : +5 V
+*  4  N/A  : +5 V
+*  6  N/A  : GND
+*  9  N/A  : GND
 
 I2S
 * 12 GPIO 18: BCLK BitClock

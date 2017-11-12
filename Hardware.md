@@ -10,7 +10,7 @@
 # Raspberry Pin Connections
 
 I2S
-*12 GPIO 18: BCLK BitClock
-*35 GPIO 19: LRCK Left/Right Clock
-*38 GPIO 20: DIN (Mic DOUT)
-*40 GPIO 21: DOUT (Speaker DIN)
+* 12 GPIO 18: BCLK BitClock
+* 35 GPIO 19: LRCK Left/Right Clock
+* 38 GPIO 20: DIN (Mic DOUT)
+* 40 GPIO 21: DOUT (Speaker DIN)

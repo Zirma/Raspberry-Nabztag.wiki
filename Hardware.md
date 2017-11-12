@@ -20,3 +20,8 @@ I2S
 * 35 GPIO 19: LRCK Left/Right Clock
 * 38 GPIO 20: DIN (Mic DOUT)
 * 40 GPIO 21: DOUT (Speaker DIN)
+
+I2C (SERVO)
+* 
+*
+*

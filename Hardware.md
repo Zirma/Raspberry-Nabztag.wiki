@@ -3,9 +3,10 @@
 * Raspberry 2 (or 3)
 * Adafruit I2S 3W Stereo Speaker Bonnet for Raspberry
 * I2S Mic SPH0645 (x2)
-* 16-Channel 12-bit PWM/Servo Driver - I2C interface - PCA9685
+* 16-Channel 12-bit PWM/Servo Driver - I2C interface - PCA9685 -  Basic Address = 0x40 (no connection)
 * 2 speakers
 * Raspberry Camera
+* ADC+PGA (I2C) ADS1115 - Basic Address = 0x48 (ADR to GND)
 
 # Raspberry Pin Connections
 Power Supply

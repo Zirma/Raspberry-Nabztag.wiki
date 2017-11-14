@@ -5,6 +5,7 @@ For the software (AI) part which uses voice recognition and home automation:
  - SARAh (http://blog.encausse.net/sarah/)
  - google (aiyprojects.withgoogle.com/voice)
  - microsoft (http://www.techrepublic.com/article/windows-10s-cortana-on-raspberry-pi-creators-update-turns-the-pi-into-voice-controlled-assistant/)
+- Jarvis (https://www.openjarvis.com)
  
 Other home automation: http://www.openhab.org
 
@@ -18,4 +19,3 @@ Other home automation: http://www.openhab.org
 - http://wiringpi.com
 - https://blog.hypriot.com/post/docker-sensor-fu-on-a-raspberry-pi
 - https://github.com/openhab/openhab-docker
-
